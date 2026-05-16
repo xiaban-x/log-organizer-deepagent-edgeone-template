@@ -131,8 +131,10 @@ rm -rf .edgeone/agent-node && edgeone dev
 | `AI_GATEWAY_API_KEY` | Yes | AI Gateway API key |
 | `AI_GATEWAY_BASE_URL` | Yes | AI Gateway base URL |
 | `AI_MODEL` | No | Model name (default: `@Pages/deepseek-v4-flash`) |
-| `BLOB_PROJECT_ID` | No | Blob storage project ID (auto-injected on Pages) |
-| `BLOB_TOKEN` | No | Blob storage token (auto-injected on Pages) |
+| `BLOB_PROJECT_ID` | No | Blob project ID (auto-injected on Pages; set manually for local dev) |
+| `BLOB_TOKEN` | No | Blob token (auto-injected on Pages; set manually for local dev) |
+
+> **Local Blob access**: Add `BLOB_PROJECT_ID` and `BLOB_TOKEN` to your `.env` file to enable analysis history persistence in local development. These are auto-injected when deployed to EdgeOne Pages.
 
 ## Project Structure
 
